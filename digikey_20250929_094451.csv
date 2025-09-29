@@ -1,0 +1,4 @@
+Input,ProductDescription,ManufacturerName,ProductStatus,OperatingTemperature,MountingType,PackageCase,RohsStatus
+MT25QU01GBBB8ESF-0SIT,IC FLASH 1GBIT SPI 166MHZ 16SOP2,Micron Technology Inc.,Active,-40°C ~ 85°C (TA),Surface Mount,"16-SOIC (0.295"", 7.50mm Width)",ROHS3 Compliant
+TPS3808G01DBVR,IC SUPERVISOR 1 CHANNEL SOT23-6,Texas Instruments,Active,-40°C ~ 125°C (TJ),Surface Mount,SOT-23-6,ROHS3 Compliant
+8P34S1102NLGI,IC CLK BUF 1:2 1.2GHZ 16VFQFPN,Renesas Electronics Corporation,Active,-40°C ~ 85°C,Surface Mount,16-VFQFN Exposed Pad,ROHS3 Compliant

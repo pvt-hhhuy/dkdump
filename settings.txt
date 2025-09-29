@@ -1,0 +1,3 @@
+# Digi-Key API credentials (no public - maximum 1000 request per day)
+client_id=YOUR_CLIENT_ID
+client_secret=YOUR_CLIENT_SECRET
